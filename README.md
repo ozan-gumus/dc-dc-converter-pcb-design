@@ -4,8 +4,9 @@ DC-DC Buck Dönüştürücü Kartı
 KOU Rover robotik takımı için Altium Designer ile tasarlanmış özgün bir karttır.
 
 
-<img width="918" height="702" alt="Ekran görüntüsü 2026-12-09 200707" src="https://github.com/user-attachments/assets/ee070c06-2645-4758-b641-b209b6e1d785" />
-
+<p align="center">
+  <img src="images/3d-top.png" width="600">
+</p>
 
 
 ## Ne işe yarar?

@@ -1,0 +1,25 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [LMR33640DDDAR.PrjPcb]
+   Generated File[Buck(36Vto2.8V).GTO]
+   Generated File[Buck(36Vto2.8V).GTP]
+   Generated File[Buck(36Vto2.8V).GTS]
+   Generated File[Buck(36Vto2.8V).GTL]
+   Generated File[Buck(36Vto2.8V).GBL]
+   Generated File[Buck(36Vto2.8V).GBS]
+   Generated File[Buck(36Vto2.8V).GBP]
+   Generated File[Buck(36Vto2.8V).GBO]
+   Generated File[Buck(36Vto2.8V).GKO]
+   Generated File[Buck(36Vto2.8V).GPT]
+   Generated File[Buck(36Vto2.8V).GPB]
+   Generated File[Buck(36Vto2.8V).GD1]
+   Generated File[Buck(36Vto2.8V).GG1]
+   Generated File[Buck(36Vto2.8V).GM]
+   Generated File[Buck(36Vto2.8V).EXTREP]
+   Generated File[Buck(36Vto2.8V).REP]
+
+
+Files Generated   : 16
+Documents Printed : 0
+
+Finished Output Generation At 00:26:20 On 13.03.2026

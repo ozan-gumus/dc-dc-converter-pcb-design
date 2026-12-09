@@ -19,7 +19,7 @@ Yüksek bir giriş gerilimini (örneğin bir bataryayı) daha düşük bir geril
 | Özellik | Değer |
 |---|---|
 | Regülatör | TI LMR33640 (senkron, anahtarlamalı buck) |
-| Giriş gerilimi | 3,8 V – 36 V |
+| Giriş gerilimi | 3,8 V – 33 V |
 | Çıkış gerilimi | 2,8 V – 22 V (trimpot ile ayarlanır) |
 | Giriş koruması | 2,6 A sigorta |
 | Kontrol | Açma/kapama anahtarı, güç LED'i |

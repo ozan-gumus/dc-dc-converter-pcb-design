@@ -1,0 +1,25 @@
+# Altium otomatik yedekleri ve logları
+History/
+Project Logs for */
+__Previews/
+
+# Altium çıktı klasörü (üretim dosyaları elle production/ klasörüne konacak)
+Project Outputs for */
+
+# Altium önizleme ve yapı dosyaları (Altium bunları kendisi yeniden üretir)
+*.PrjPcbStructure
+*.SchDocPreview
+*.PcbDocPreview
+*.SchLibPreview
+*.PcbLibPreview
+
+# Geçici ve yedek dosyalar
+*.bak
+*.tmp
+*.log
+~$*
+
+# İşletim sistemi dosyaları
+Thumbs.db
+desktop.ini
+.DS_Store

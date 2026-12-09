@@ -1,0 +1,12 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [LMR33640DDDAR.PrjPcb]
+   Generated File[Buck(36Vto2.8V).TXT]
+   Generated File[Buck(36Vto2.8V).LDP]
+   Generated File[Buck(36Vto2.8V).DRR]
+
+
+Files Generated   : 3
+Documents Printed : 0
+
+Finished Output Generation At 00:29:38 On 13.03.2026

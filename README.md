@@ -34,7 +34,17 @@ Yüksek bir giriş gerilimini (örneğin bir bataryayı) daha düşük bir geril
 - **Daha uzun batarya ömrü:** Harcanan enerji azaldığı için mobil robotlarda batarya daha uzun dayanır.
 - **Küçük boyut:** Senkron yapıdaki regülatörün anahtarlama transistörleri entegrenin içindedir. Bu sayede az parça ile küçük bir kart elde edilir.
 - **Tek kart, birçok gerilim:** Sabit çıkışlı bir kart yerine, 5 V, 12 V gibi farklı ihtiyaçlar aynı kartla karşılanabilir.
+- 
+## Tasarım süreci ve belgeler
 
+Kartın ilk sürümü 22 V girişten sabit 5 V çıkış verecek şekilde tasarlandı. Bileşen değerleri
+(bobin, giriş/çıkış kapasitörleri, feedback dirençleri) datasheet formülleriyle hesaplandı ve
+devre LTspice'ta simüle edildi: 2,5 Ω yükte 5 V çıkış ve 2 A akım doğrulandı.
+
+Güncel sürümde çıkış gerilimi trimpot ile ayarlanabilir hale getirildi.
+
+- [İlk sürüm tasarım ve simülasyon raporu (PDF)](docs/design-report-v1.pdf)
+- [Güncel şematik (PDF)](docs/schematic.pdf)
 ## Klasör yapısı
 
 | Klasör | İçerik |
